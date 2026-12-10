@@ -4,6 +4,8 @@ title: Open Facilitation Library
 
 Open standards for AI-assisted facilitation and deliberative democracy: portable method specs, plus the research and reference behind them — all open source.
 
+[Project website → openfac.org](https://openfac.org/)
+
 ## Seminars
 
 The OFL seminar series brings together experts in facilitation, deliberative democracy, and AI-assisted dialogue.
