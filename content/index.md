@@ -48,7 +48,7 @@ OFL's core artifact is the **method spec**: a portable, forkable definition of a
 - **A protocol** — the method itself, as a forkable spec: its stages, roles, facilitator prompts, and what carries between them. Fork it, adapt it, run it on any capable runtime.
 - **Evals** — how you know it ran well: rubrics scored against the conversation, interoperable with [weval](https://weval.org)'s open eval format.
 
-Nine methods are published in the [method-specs registry](https://github.com/Open-Facilitation-Library/method-specs); browse them under [[method-specs/protocols/index|protocols]].
+Seventeen methods are published in the [method-specs registry](https://github.com/Open-Facilitation-Library/method-specs); browse them under [[method-specs/protocols/index|protocols]].
 
 The rest of the library is the research and reference these specs draw on — abstract **patterns** (facilitation methodologies described with the Why-How-Who framework) and **teardowns** (how many real platforms orchestrate AI facilitation agents today).
 

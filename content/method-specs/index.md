@@ -6,7 +6,7 @@ A **method spec** is a portable, forkable definition of a facilitation method th
 
 This is the open standard the Open Facilitation Library is building: methods you can fork, adapt, and run anywhere, instead of locking facilitation know-how inside one platform.
 
-The specs live in the public [method-specs registry](https://github.com/Open-Facilitation-Library/method-specs). Nine methods are published so far, from Dynamic Facilitation and Focused Conversation to a full Governance Meeting chain. Browse them all under [[method-specs/protocols/index|protocols]].
+The specs live in the public [method-specs registry](https://github.com/Open-Facilitation-Library/method-specs). Seventeen methods are published so far, from SWOT Analysis and Dynamic Facilitation to a full Governance Meeting chain. Browse them all under [[method-specs/protocols/index|protocols]].
 
 ## Interoperability
 
