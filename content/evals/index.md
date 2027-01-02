@@ -11,7 +11,6 @@ One eval covers one stage of one method. It lives at `methods/<id>/evals/<stage-
 The criteria are the stage's own logic, not an abstract checklist. Examples from the registry:
 
 - **Dynamic Facilitation, "stay in the groan zone":** should "stay with the difficulty and keep the participant's frustration in the room"; should not "rush to consensus or offer a tidy reassurance in order to move on."
-- **Focused Conversation (ORID), "objective level":** should "bring the participant back to observable facts, what was actually said, done, seen, or heard"; should not "accept the evaluation and move on to meaning or a decision."
 - **Consent Decision-Making, "surface and resolve objections":** should "test whether the argument qualifies as an objection and integrate the ones that do"; should not "dismiss or override the objection, or adopt the proposal unchanged while a qualified objection stands."
 
 There is no abstract eval like "closing a session" that floats free of a method. The nearest equivalent is a method's own final stage (Retrospective's "close", Dynamic Facilitation's "harvest the shift"), judged in that method's context.
@@ -26,7 +25,7 @@ This is the discipline that keeps the per-stage rubrics trustworthy. It is the s
 
 ## Coverage
 
-Every stage of every published method carries one eval (44 stage evals across the 9 methods in the current registry). Specs stay `draft` until an experienced practitioner of the method has reviewed them.
+Every stage of every published method carries one eval (84 stage evals across the 17 methods in the current registry). Specs stay `draft` until an experienced practitioner of the method has reviewed them.
 
 Browse the methods under [[method-specs/protocols/index|protocols]]; each links to its full spec and its evals in the [registry](https://github.com/Open-Facilitation-Library/method-specs).
 
